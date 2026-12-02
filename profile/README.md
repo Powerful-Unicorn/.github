@@ -1,3 +1,54 @@
+# FoodieBuddy
+
+A multimodal, generative AI-powered Korean food discovery service for international visitors and residents with dietary restrictions.
+
+## Overview
+
+FoodieBuddy helps international users navigate Korean cuisine by providing personalized food recommendations, ingredient information, and image-based menu explanations tailored to their dietary restrictions.
+
+The project aims to reduce linguistic and cultural barriers to Korean food through generative AI and public food ingredient data.
+
+## Key Features
+
+- Menu Recognition: Explains photographed Korean menus with pronunciation guides, contextual translations, and dietary information.
+- Side Dish Analysis: Identifies Korean side dishes and provides relevant ingredient and dietary information.
+- Personalized Recommendations: Suggests Korean dishes based on individual dietary restrictions.
+- AI-generated Food Images: Visualizes recommended dishes using Stable Diffusion.
+- Bookmarks & Ratings: Allows users to save and rate dishes.
+
+## Technology Stack
+
+| Component | Technologies |
+|---|---|
+| Backend | Java, Spring Boot |
+| Chat Server | Python, FastAPI |
+| Generative AI | GPT-4o, Stable Diffusion |
+| External Data | Rural Development Administration Food Ingredient Data API |
+| AI Approach | Retrieval-Augmented Generation (RAG), Multimodal AI |
+
+## Awards & Recognition
+
+- Excellence Award, Computer Science Capstone Project, Ewha Womans University, 2024
+- Excellence Award (Korea Tourism Organization President’s Award), Korea Tourism Data Lab Use Case Competition, 2024
+
+## Team & Contributions
+
+Developed by a three-member capstone project team at Ewha Womans University.
+
+| Member | Role | Repositories |
+|---|---|---|
+| Minseo Son | Team Leader & Backend Developer | [Backend](https://github.com/Powerful-Unicorn/FoodieBuddy_Server), [Chat Server](https://github.com/Powerful-Unicorn/FoodieBuddy_Server_Chat) |
+| Hayeon Do | Frontend Developer | [Client](https://github.com/Powerful-Unicorn/FoodieBuddy_Client) |
+| Jihoo Chung | AI Developer | [AI](https://github.com/Powerful-Unicorn/FoodieBuddy_AI) |
+
+## Repositories
+
+- [FoodieBuddy Server](https://github.com/Powerful-Unicorn/FoodieBuddy_Server)
+- [FoodieBuddy Chat Server](https://github.com/Powerful-Unicorn/FoodieBuddy_Server_Chat)
+- [FoodieBuddy AI](https://github.com/Powerful-Unicorn/FoodieBuddy_AI)
+- [FoodieBuddy Client](https://github.com/Powerful-Unicorn/FoodieBuddy_Client)
+
+---
 # FoodieBuddy😋
 **Dietary Restrictions을 가진 외국인을 위한 생성형 AI 기반 맞춤형 한식 정보 제공 서비스**
 
